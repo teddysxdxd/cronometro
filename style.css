@@ -1,0 +1,13 @@
+body { font-family: 'Segoe UI', sans-serif; background: #f4f4f9; display: flex; justify-content: center; padding: 20px; }
+.container { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); width: 100%; max-width: 600px; text-align: center; }
+.display { font-size: 3rem; font-weight: bold; margin: 20px 0; color: #2c3e50; font-family: monospace; }
+.controls button { padding: 10px 20px; margin: 5px; cursor: pointer; border: none; border-radius: 5px; font-weight: bold; }
+#btnIniciar { background: #27ae60; color: white; }
+#btnCapturar { background: #2980b9; color: white; }
+#btnReiniciar { background: #e74c3c; color: white; }
+button:disabled { background: #bdc3c7 !important; cursor: not-allowed; }
+.input-group { margin: 20px 0; }
+input { padding: 10px; width: 80%; border: 1px solid #ddd; border-radius: 5px; }
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { border-bottom: 1px solid #ddd; padding: 12px; text-align: left; }
+th { background: #ecf0f1; }

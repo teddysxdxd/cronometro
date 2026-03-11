@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cronometraje</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Cronometraje de Competidores</h1>
+        <div class="display" id="display">00:00:00.000</div>
+        
+        <div class="controls">
+            <button id="btnIniciar" onclick="iniciar()">Iniciar Carrera</button>
+            <button id="btnCapturar" onclick="capturar()" disabled>Capturar Competidor</button>
+            <button id="btnReiniciar" onclick="reiniciar()">Reiniciar</button>
+        </div>
+
+        <div class="input-group">
+            <input type="text" id="nombreCompetidor" placeholder="Nombre del competidor">
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Nombre</th>
+                    <th>Tiempo Total</th>
+                    <th>Diferencia vs Líder</th>
+                </tr>
+            </thead>
+            <tbody id="tablaTiempos">
+                </tbody>
+        </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
